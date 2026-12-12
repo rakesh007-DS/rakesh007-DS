@@ -2,9 +2,6 @@
 
 <img src="assets/manga-banner.svg" width="100%" alt="Rakesh Pallepogu — The Agent Architect" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=EF8AB8&center=true&vCenter=true&width=600&lines=Building+trustworthy+AI+systems;Agentic+AI+%7C+RAG+%7C+Machine+Learning;Every+commit+is+a+new+chapter)](https://github.com/rakesh007-DS)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-34304D?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rakesh-pallepogu-225b7b2a1/) [![GitHub](https://img.shields.io/badge/GitHub-FOLLOW-34304D?style=for-the-badge&logo=github)](https://github.com/rakesh007-DS) [![Flagship](https://img.shields.io/badge/AgentGuard-LIVE_DEMO-EF8AB8?style=for-the-badge)](https://agentguard-ai.com)
 
 </div>
 

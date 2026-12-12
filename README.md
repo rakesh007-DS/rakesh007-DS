@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/manga-banner.svg" width="100%" alt="Rakesh Pallepogu — The Agent Architect" />
 
 
 </div>
